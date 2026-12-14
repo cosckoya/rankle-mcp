@@ -6,7 +6,8 @@ backed by pinned profiles and a scope guard.
 
 ## Status
 
-- Phase 0: repository initialized with `rankle`, `nuclei` and `toolbox` as pinned submodules.
+- Phase 0: repository initialized. The `rankle`, `nuclei` and `toolbox` sources stay local under
+  `code/`, which git ignores; their reference commits are in `manifest.yaml`.
 - Phase 1 vertical slice: scope sessions, caching, an unprivileged Nmap tool, normalized findings,
   and Markdown/JSON export.
 

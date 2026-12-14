@@ -1,9 +1,0 @@
-[submodule "nuclei"]
-	path = nuclei
-	url = https://github.com/cosckoya/nuclei.git
-[submodule "rankle"]
-	path = rankle
-	url = https://github.com/cosckoya/rankle.git
-[submodule "toolbox"]
-	path = toolbox
-	url = https://github.com/cosckoya/toolbox.git

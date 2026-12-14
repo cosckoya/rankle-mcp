@@ -1,21 +1,21 @@
-# Pinned versions for the rankle-mcp orchestration layer.
-# Every MCP result records these values for reproducibility.
+# Reference versions of the local repositories under code/.
+# These directories are ignored by git; every MCP result records these values for reproducibility.
 
 version: 1
 
 components:
   rankle:
-    path: rankle
+    path: code/rankle
     url: https://github.com/cosckoya/rankle.git
     commit: 93d4a45d69c9946b2d595193da67d8d2afc73271
     runtime: python>=3.11
   nuclei:
-    path: nuclei
+    path: code/nuclei
     url: https://github.com/cosckoya/nuclei.git
     commit: b9392b3230311f5f1e79ca86de635bdf420a2513
     binary: nuclei>=3
   toolbox:
-    path: toolbox
+    path: code/toolbox
     url: https://github.com/cosckoya/toolbox.git
     commit: 3b79d0ce83cba2bb06940ada039e788b77364bbc
     base: kalilinux/kali-rolling

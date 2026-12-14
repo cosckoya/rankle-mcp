@@ -10,6 +10,9 @@ venv/
 .mypy_cache/
 .ruff_cache/
 
+# Local tool repositories, not part of this project
+code/
+
 # Runtime artifacts
 artifacts/
 output/

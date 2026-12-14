@@ -3,7 +3,8 @@
 ## Scope
 
 This repository is the MCP orchestration layer for the existing `rankle`, `nuclei`, and `toolbox`
-repositories. Those three are git submodules pinned in `manifest.yaml`.
+repositories. Those three are kept locally under `code/`, which git ignores. Their reference
+commits are recorded in `manifest.yaml`.
 
 The server wraps their commands behind stable MCP tools. It does not reimplement reconnaissance.
 
