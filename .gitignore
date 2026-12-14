@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Runtime artifacts
+artifacts/
+output/
+sessions/
+
+# Local configuration overrides
+opencode.jsonc
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/

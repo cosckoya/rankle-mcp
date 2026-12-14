@@ -1,0 +1,25 @@
+# Pinned versions for the rankle-mcp orchestration layer.
+# Every MCP result records these values for reproducibility.
+
+version: 1
+
+components:
+  rankle:
+    path: rankle
+    url: https://github.com/cosckoya/rankle.git
+    commit: 93d4a45d69c9946b2d595193da67d8d2afc73271
+    runtime: python>=3.11
+  nuclei:
+    path: nuclei
+    url: https://github.com/cosckoya/nuclei.git
+    commit: b9392b3230311f5f1e79ca86de635bdf420a2513
+    binary: nuclei>=3
+  toolbox:
+    path: toolbox
+    url: https://github.com/cosckoya/toolbox.git
+    commit: 3b79d0ce83cba2bb06940ada039e788b77364bbc
+    base: kalilinux/kali-rolling
+
+observed_tools:
+  nmap: 7.98
+  docker: 27.3.1
