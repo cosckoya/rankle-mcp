@@ -21,7 +21,7 @@ The server wraps their commands behind stable MCP tools. It does not reimplement
 
 ## Layout
 
-- `src/rankle_mcp/` - MCP server, schema, policy, adapters, profiles.
-- `profiles/` - canonical command definitions (passive, standard, active).
+- `src/rankle_mcp/` - MCP server, schema, policy and adapters.
+- `src/rankle_mcp/profiles/` - canonical command definitions, currently `standard.json`.
 - `opencode.jsonc.example` - MCP registration and per-agent tool permissions.
 - `manifest.yaml` - pinned submodule commits and observed tool versions.

@@ -1,0 +1,12 @@
+{
+  "name": "standard",
+  "description": "Unprivileged TCP connect scan of the 20 most common ports.",
+  "tools": {
+    "port_scan": {
+      "flags": ["-sT", "-Pn", "-T3", "--top-ports", "20", "--open"],
+      "timeout_seconds": 120,
+      "mitre": ["T1046"],
+      "mitre_note": "Verify technique mapping against the current ATT&CK release before formal use."
+    }
+  }
+}

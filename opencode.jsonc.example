@@ -1,0 +1,42 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "servers": {
+      "rankle-mcp": {
+        "type": "local",
+        "command": [
+          "uv",
+          "run",
+          "--directory",
+          "/home/cosckoya/hack/rankle-mcp",
+          "rankle-mcp"
+        ],
+        "cwd": "/home/cosckoya/hack/rankle-mcp",
+        "protocol": "legacy"
+      }
+    }
+  },
+  "agents": {
+    "puck": {
+      "permissions": [
+        { "action": "rankle_mcp_*", "resource": "*", "effect": "deny" },
+        { "action": "rankle_mcp_roe_*", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_session_status", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_dry_run", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_findings_summarize", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_report_export", "resource": "*", "effect": "allow" }
+      ]
+    },
+    "shadow": {
+      "permissions": [
+        { "action": "rankle_mcp_*", "resource": "*", "effect": "deny" },
+        { "action": "rankle_mcp_roe_*", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_session_status", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_dry_run", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_port_scan", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_findings_summarize", "resource": "*", "effect": "allow" },
+        { "action": "rankle_mcp_report_export", "resource": "*", "effect": "allow" }
+      ]
+    }
+  }
+}

@@ -5,6 +5,11 @@ __pycache__/
 venv/
 *.egg-info/
 
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
 # Runtime artifacts
 artifacts/
 output/
